@@ -1,0 +1,19 @@
+services:
+- type: web
+  name: og-vault
+  env: node
+  plan: free
+  buildCommand: ""
+  startCommand: "node app.js"
+  healthCheckPath: /health
+  envVars:
+  - key: ADMIN_PASSWORD
+    value: changeme
+  - key: STRIPE_WEBHOOK_SECRET
+    sync: false
+  - key: DISCORD_CLIENT_ID
+    sync: false
+  - key: DISCORD_CLIENT_SECRET
+    sync: false
+  - key: DISCORD_REDIRECT_URI
+    sync: false

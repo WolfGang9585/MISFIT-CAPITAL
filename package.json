@@ -1,0 +1,11 @@
+{
+  "name": "og-vault-everything",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
